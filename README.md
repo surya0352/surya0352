@@ -24,65 +24,8 @@ Currently, I'm focused on strengthening my foundations in \*\*C++, Python, Data 
 \
 \## 🛠️ Tech Stack\
 \
-\### 👨‍💻 Programming Languages\
 \
-\<p>\
-&#x20; \<img src="https\://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>\
-\</p>\
-\
-\### 🌐 Web Development\
-\
-\<p>\
-&#x20; \<img src="https\://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>\
-\</p>\
-\
-\### 🔧 Tools & Platforms\
-\
-\<p>\
-&#x20; \<img src="https\://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>\
-&#x20; \<img src="https\://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>\
-\</p>\
-\
-\---\
-\
-\# 📊 My Coding Progress\
-\
-\## 🟡 LeetCode\
-\
-I regularly practice \*\*Data Structures & Algorithms\*\* on LeetCode to improve my problem-solving ability and prepare for technical interviews.\
-\
-\<p align="center">\
-&#x20; \<a href="https\://leetcode.com/u/surya1203/">\
-&#x20;   \<img src="https\://leetcard.jacoblin.cool/surya1203?theme=dark&font=Baloo&ext=contest" alt="Surya's LeetCode Stats"/>\
-&#x20; \</a>\
-\</p>\
-\
-\<p align="center">\
-&#x20; \<a href="https\://leetcode.com/u/surya1203/">\
-&#x20;   \<img src="https\://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>\
-&#x20; \</a>\
-\</p>\
-\
-\---\
-\
-\## 🟤 CodeChef\
-\
-I also practice competitive programming and problem solving on CodeChef.\
-\
-\<p align="center">\
-&#x20; \<a href="https\://www\.codechef.com/users/surya1203">\
-&#x20;   \<img src="https\://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>\
-&#x20; \</a>\
-\</p>\
-\
-🔗 \*\*CodeChef:\*\* https\://www\.codechef.com/users/surya1203\
-\
-\---\
+
 \
 \## 🟢 GitHub Activity\
 \
