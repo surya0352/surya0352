@@ -21,8 +21,6 @@ I'm a 2nd-year Computer Science student at ABES Engineering College, Ghaziabad. 
 | **Personal Expense Tracker** *(team of 4)* | Full-stack web app to record personal expenses and visualise spending with charts | HTML, CSS, JavaScript, FastAPI, MySQL, Chart.js |
 | **BloodConnect** *(in progress, team of 4)* | Connects emergency blood requesters with nearby registered donors | MongoDB, Express, React, Node.js |
  
-More code: [LeetCode solutions](https://github.com/surya0352/leet-code) · [C++ practice](https://github.com/surya0352/CPP) · [Amazon clone](https://github.com/surya0352/Amazon-Clone)
- 
 ## 🛠️ Tech Stack
  
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
