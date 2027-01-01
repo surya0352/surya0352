@@ -18,9 +18,8 @@ I'm a 2nd-year Computer Science student at ABES Engineering College, Ghaziabad. 
  
 | Project | What it does | Tech |
 |---|---|---|
-| **Credit Card Transaction & Fraud Pattern Analysis** | Analysed 284,807 transactions, only 492 (0.17%) of them fraudulent | Python, Oracle SQL, Power BI |
+| **Personal Expense Tracker** *(team of 4)* | Full-stack web app to record personal expenses and visualise spending with charts | HTML, CSS, JavaScript, FastAPI, MySQL, Chart.js |
 | **BloodConnect** *(in progress, team of 4)* | Connects emergency blood requesters with nearby registered donors | MongoDB, Express, React, Node.js |
-| **Data Detectives (Kaggle)** | Cleaned 20,500 messy orders and answered 40 analytical questions | Data cleaning and analysis |
  
 More code: [LeetCode solutions](https://github.com/surya0352/leet-code) · [C++ practice](https://github.com/surya0352/CPP) · [Amazon clone](https://github.com/surya0352/Amazon-Clone)
  
